@@ -270,8 +270,8 @@ end
 hook.Add("SpawnMenuOpen", "NADMOD.SpawnMenuOpen", NADMOD.SpawnMenuOpen)
 
 function NADMOD.PopulateToolMenu()
-	spawnmenu.AddToolMenuOption("Utilities", "NADMOD Prop Protection", "Admin", "Admin", "", "", NADMOD.AdminPanel)
-	spawnmenu.AddToolMenuOption("Utilities", "NADMOD Prop Protection", "Client", "Client", "", "", NADMOD.ClientPanel)
+	spawnmenu.AddToolMenuOption("Utilities", "NADMOD Prop Protection", "NPPAdmin", "Admin", "", "", NADMOD.AdminPanel)
+	spawnmenu.AddToolMenuOption("Utilities", "NADMOD Prop Protection", "NPPClient", "Client", "", "", NADMOD.ClientPanel)
 end
 hook.Add("PopulateToolMenu", "NADMOD.PopulateToolMenu", NADMOD.PopulateToolMenu)
 
